@@ -1,0 +1,12 @@
+# Local application packages and analysis output
+*.apk
+*.aab
+*.apks
+*.dex
+*.odex
+*.vdex
+
+# Local extracted assets / generated reports
+local-apk/
+extracted/
+analysis-output/
